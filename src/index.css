@@ -1,0 +1,80 @@
+/* Global overrides on top of generated Tailwind */
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f9f9ff;
+  color: #141b2b;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Design system — color tokens */
+:root {
+  --c-primary:            #0058be;
+  --c-primary-container:  #2170e4;
+  --c-surface:            #f9f9ff;
+  --c-surface-bright:     #f9f9ff;
+  --c-surface-dim:        #d3daef;
+  --c-surface-low:        #f1f3ff;
+  --c-surface-med:        #e9edff;
+  --c-surface-high:       #e1e8fd;
+  --c-surface-highest:    #dce2f7;
+  --c-surface-lowest:     #ffffff;
+  --c-on-bg:              #141b2b;
+  --c-on-surface:         #141b2b;
+  --c-on-surface-var:     #424754;
+  --c-outline:            #727785;
+  --c-outline-var:        #c2c6d6;
+  --c-error:              #ba1a1a;
+  --c-error-container:    #ffdad6;
+  --c-on-error-container: #93000a;
+  --c-secondary-container:#d6e0f1;
+  --c-on-secondary-container: #596372;
+  --c-tertiary:           #006947;
+}
+
+/* Material Symbols helper */
+.icon {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  user-select: none;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+.icon-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
+
+/* Silk gradient */
+.silk-gradient {
+  background: linear-gradient(135deg, #0058be 0%, #2170e4 100%);
+}
+
+/* Font helpers */
+.font-manrope { font-family: 'Manrope', sans-serif; }
